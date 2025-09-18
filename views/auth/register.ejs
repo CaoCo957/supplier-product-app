@@ -1,0 +1,15 @@
+<%- include('../partials/header') %>
+    <h1>Register</h1>
+    <% if (typeof error !== 'undefined') { %>
+        <p style="color:red">
+            <%= error %>
+        </p>
+        <% } %>
+            <form action="/register" method="POST">
+                <input name="username" placeholder="Username" required />
+                <input name="email" type="email" placeholder="Email" required />
+                <input name="phone" placeholder="Phone" />
+                <input name="password" type="password" placeholder="Password" required />
+                <button type="submit">Register</button>
+            </form>
+            <%- include('../partials/footer') %>

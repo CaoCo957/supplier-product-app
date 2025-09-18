@@ -1,0 +1,12 @@
+<%- include('../partials/header') %>
+    <h1>Forgot password</h1>
+    <% if (typeof info !== 'undefined') { %>
+        <p style="color:green">
+            <%= info %>
+        </p>
+        <% } %>
+            <form action="/forgot" method="POST">
+                <input name="email" type="email" placeholder="Your email" required />
+                <button type="submit">Send reset instructions</button>
+            </form>
+            <%- include('../partials/footer') %>

@@ -1,0 +1,10 @@
+<%- include('../partials/header') %>
+
+    <h1>New Supplier</h1>
+    <form action="/suppliers" method="POST">
+        <input name="name" placeholder="Name" required />
+        <input name="address" placeholder="Address" />
+        <input name="phone" placeholder="Phone" />
+        <button type="submit">Create</button>
+    </form>
+    <%- include('../partials/footer') %>
